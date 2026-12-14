@@ -1,0 +1,357 @@
+
+/* =================================
+   1. Warna dan pengaturan dasar
+================================= */
+
+:root {
+    --navy: #102c3b;
+    --teal: #0d9488;
+    --blue: #2563eb;
+    --orange: #d97706;
+    --background: #f1f5f9;
+    --white: #ffffff;
+    --text: #1e293b;
+    --muted: #64748b;
+    --border: #e2e8f0;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: var(--background);
+    color: var(--text);
+    line-height: 1.6;
+}
+
+.container {
+    width: 92%;
+    max-width: 1250px;
+    margin: 0 auto;
+}
+
+/* =================================
+   2. Header Dashboard
+================================= */
+
+.hero {
+    background: linear-gradient(
+        120deg,
+        #102c3b,
+        #174b50
+    );
+    color: var(--white);
+    padding: 28px 0 42px;
+}
+
+.topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    padding-bottom: 24px;
+    border-bottom: 1px solid rgba(255,255,255,0.15);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.brand-icon {
+    width: 52px;
+    height: 52px;
+    display: grid;
+    place-items: center;
+    background: rgba(94,234,212,0.12);
+    color: #5eead4;
+    border-radius: 14px;
+}
+
+.brand h2 {
+    font-size: 22px;
+    line-height: 1.3;
+}
+
+.brand span {
+    font-size: 10px;
+    letter-spacing: 1.8px;
+    color: #b5cbd2;
+}
+
+.period {
+    padding: 8px 16px;
+    border: 1px solid rgba(255,255,255,0.25);
+    border-radius: 30px;
+    font-size: 13px;
+    white-space: nowrap;
+}
+
+.hero-content {
+    padding-top: 32px;
+}
+
+.hero-content .eyebrow {
+    color: #5eead4;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.hero-content h1 {
+    font-size: clamp(25px, 4vw, 38px);
+    line-height: 1.3;
+    margin-bottom: 12px;
+    letter-spacing: -0.7px;
+}
+
+.hero-content > p:last-child {
+    color: #c7dce1;
+    font-size: 15px;
+    max-width: 700px;
+}
+
+/* =================================
+   3. Bagian utama
+================================= */
+
+.dashboard {
+    padding-top: 30px;
+    padding-bottom: 40px;
+}
+
+.section-heading {
+    margin-bottom: 20px;
+}
+
+.section-heading h2 {
+    color: var(--navy);
+    font-size: 23px;
+    letter-spacing: -0.4px;
+}
+
+.section-heading p {
+    color: var(--muted);
+    font-size: 14px;
+    margin-top: 4px;
+}
+
+/* =================================
+   4. Kartu Ringkasan
+================================= */
+
+.summary-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 18px;
+    margin-bottom: 35px;
+}
+
+.summary-card {
+    background: var(--white);
+    padding: 24px;
+    border: 1px solid var(--border);
+    border-top: 4px solid var(--teal);
+    border-radius: 14px;
+    box-shadow: 0 4px 15px rgba(15,23,42,0.04);
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.summary-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 22px rgba(15,23,42,0.08);
+}
+
+.summary-card.blue {
+    border-top-color: var(--blue);
+}
+
+.summary-card.orange {
+    border-top-color: var(--orange);
+}
+
+.summary-card p {
+    font-size: 13px;
+    color: var(--muted);
+    font-weight: 600;
+}
+
+.summary-card h3 {
+    font-size: clamp(22px, 2.2vw, 30px);
+    color: var(--navy);
+    margin: 10px 0 5px;
+    font-variant-numeric: tabular-nums;
+    overflow-wrap: anywhere;
+}
+
+.summary-card span {
+    font-size: 12px;
+    color: var(--muted);
+}
+
+/* =================================
+   5. Kartu Visualisasi
+================================= */
+
+.charts-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.chart-card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    padding: 24px;
+    box-shadow: 0 4px 15px rgba(15,23,42,0.04);
+    min-width: 0;
+}
+
+.chart-card.full-width {
+    grid-column: 1 / -1;
+}
+
+.chart-tag {
+    display: inline-block;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+    color: #0f766e;
+    background: #e6f7f4;
+    padding: 5px 10px;
+    border-radius: 6px;
+    margin-bottom: 12px;
+}
+
+.chart-card h3 {
+    color: var(--navy);
+    font-size: 19px;
+    margin-bottom: 6px;
+    line-height: 1.4;
+}
+
+.chart-card p {
+    color: var(--muted);
+    font-size: 13px;
+}
+
+.chart-area {
+    position: relative;
+    width: 100%;
+    height: 300px;
+    margin-top: 22px;
+}
+
+.line-area {
+    height: 320px;
+}
+
+.status {
+    color: var(--muted);
+    font-size: 13px;
+    margin-bottom: 16px;
+}
+
+/* =================================
+   6. Footer
+================================= */
+
+footer {
+    border-top: 1px solid var(--border);
+    text-align: center;
+    padding: 24px 0;
+    color: var(--muted);
+    font-size: 13px;
+}
+
+footer a {
+    color: #0f766e;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+footer a:hover {
+    text-decoration: underline;
+}
+
+/* =================================
+   7. Responsive Design
+================================= */
+
+@media (max-width: 1000px) {
+    .summary-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 768px) {
+    .charts-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .chart-card {
+        padding: 20px;
+    }
+
+    .line-area {
+        height: 280px;
+    }
+
+    .hero {
+        padding-bottom: 30px;
+    }
+
+    .brand h2 {
+        font-size: 18px;
+    }
+
+    .brand span {
+        font-size: 9px;
+        letter-spacing: 0.8px;
+    }
+}
+
+@media (max-width: 480px) {
+    .summary-grid {
+        grid-template-columns: 1fr;
+        gap: 12px;
+    }
+
+    .topbar {
+        flex-wrap: wrap;
+        gap: 14px;
+    }
+
+    .summary-card {
+        padding: 18px;
+    }
+
+    .chart-card {
+        padding: 16px;
+    }
+
+    .chart-area {
+        height: 260px;
+    }
+
+    .section-heading h2 {
+        font-size: 21px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .summary-card {
+        transition: none;
+    }
+
+    .summary-card:hover {
+        transform: none;
+    }
+}

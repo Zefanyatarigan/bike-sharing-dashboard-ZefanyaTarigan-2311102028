@@ -1,0 +1,184 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Dashboard visualisasi data penyewaan sepeda Capital Bikeshare tahun 2011–2012.">
+
+    <title>Bike Sharing Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="hero">
+        <div class="container">
+
+            <div class="topbar">
+                <div class="brand">
+                    <div class="brand-icon">
+                        <svg viewBox="0 0 24 24" width="28" height="28"
+                             fill="none" stroke="currentColor"
+                             stroke-width="1.7" stroke-linecap="round"
+                             stroke-linejoin="round" aria-hidden="true">
+                            <circle cx="5" cy="17" r="4"/>
+                            <circle cx="19" cy="17" r="4"/>
+                            <path d="M5 17l5-9 5 9H5M15 17l3-11h3M8 8h5"/>
+                        </svg>
+                    </div>
+
+                    <div>
+                        <h2>Bike Sharing</h2>
+                        <span>DATA ANALYTICS DASHBOARD</span>
+                    </div>
+                </div>
+
+                <span class="period">2011 – 2012</span>
+            </div>
+
+            <div class="hero-content">
+                <p class="eyebrow">DATA VISUALIZATION</p>
+
+                <h1>Dashboard Visualisasi Data Penyewaan Sepeda</h1>
+
+                <p>
+                    Analisis pola, tren, dan komposisi penyewaan
+                    sepeda Capital Bikeshare di Washington D.C.
+                </p>
+            </div>
+
+        </div>
+    </header>
+
+    <main class="container dashboard">
+
+        <!-- Ringkasan Data -->
+        <section aria-labelledby="summary-title">
+
+            <div class="section-heading">
+                <h2 id="summary-title">Ringkasan Data</h2>
+                <p>Gambaran umum aktivitas penyewaan sepeda.</p>
+            </div>
+
+            <div class="summary-grid">
+
+                <article class="summary-card teal">
+                    <p>Total Penyewaan</p>
+                    <h3 id="totalRental">—</h3>
+                    <span>Seluruh periode</span>
+                </article>
+
+                <article class="summary-card blue">
+                    <p>Rata-rata Harian</p>
+                    <h3 id="averageRental">—</h3>
+                    <span>Penyewaan per hari</span>
+                </article>
+
+                <article class="summary-card blue">
+                    <p>Penyewaan Terdaftar</p>
+                    <h3 id="registeredRental">—</h3>
+                    <span>Registered</span>
+                </article>
+
+                <article class="summary-card orange">
+                    <p>Penyewaan Tidak Terdaftar</p>
+                    <h3 id="casualRental">—</h3>
+                    <span>Casual</span>
+                </article>
+
+            </div>
+        </section>
+
+        <!-- Visualisasi Data -->
+        <section aria-labelledby="visualization-title">
+
+            <div class="section-heading">
+                <h2 id="visualization-title">Visualisasi Data</h2>
+                <p>Analisis penyewaan berdasarkan waktu dan kategori.</p>
+            </div>
+
+            <p id="status" class="status" role="status">
+                Data belum dimuat.
+            </p>
+
+            <div class="charts-grid">
+
+                <!-- Line Chart -->
+                <article class="chart-card full-width">
+
+                    <span class="chart-tag">LINE CHART</span>
+
+                    <h3>Tren Penyewaan Sepeda Bulanan</h3>
+
+                    <p>Perkembangan total penyewaan dari Januari 2011 hingga Desember 2012.</p>
+
+                    <div class="chart-area line-area">
+                        <canvas id="lineChart" role="img"
+                            aria-label="Grafik tren penyewaan bulanan">
+                        </canvas>
+                    </div>
+
+                </article>
+
+                <!-- Bar Chart -->
+                <article class="chart-card">
+
+                    <span class="chart-tag">BAR CHART</span>
+
+                    <h3>Rata-rata Penyewaan Berdasarkan Hari</h3>
+
+                    <p>Perbandingan rata-rata jumlah penyewaan antarhari.</p>
+
+                    <div class="chart-area">
+                        <canvas id="barChart" role="img"
+                            aria-label="Grafik rata-rata penyewaan berdasarkan hari">
+                        </canvas>
+                    </div>
+
+                </article>
+
+                <!-- Pie Chart -->
+                <article class="chart-card">
+
+                    <span class="chart-tag">PIE CHART</span>
+
+                    <h3>Komposisi Penyewaan</h3>
+
+                    <p>Proporsi penyewaan berdasarkan jenis pengguna.</p>
+
+                    <div class="chart-area">
+                        <canvas id="pieChart" role="img"
+                            aria-label="Grafik komposisi penyewaan berdasarkan jenis pengguna">
+                        </canvas>
+                    </div>
+
+                </article>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <p>Bike Sharing Dashboard | Visualisasi Data</p>
+
+            <p>
+                Sumber:
+                <a href="https://archive.ics.uci.edu/dataset/275/bike+sharing+dataset"
+                   target="_blank" rel="noopener noreferrer">
+                    UCI Machine Learning Repository
+                </a>
+            </p>
+        </div>
+    </footer>
+
+   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.5.1/dist/chart.umd.min.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
