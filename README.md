@@ -77,9 +77,17 @@ Kolom yang digunakan: registered dan casual.
 4. Jalankan file index.html melalui Live Server.
 5. Pastikan koneksi internet tersedia untuk memuat Chart.js.
 
+
 ## Link Deployment
 
-Deployment Vercel: Dalam proses.
+Dashboard dapat diakses secara publik melalui Vercel:
+
+https://bike-sharing-dashboard-zefanya.vercel.app/
+
+Repository GitHub:
+
+https://github.com/Zefanyatarigan/bike-sharing-dashboard-ZefanyaTarigan-2311102028
+
 
 ## Referensi
 
